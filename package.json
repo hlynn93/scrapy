@@ -1,0 +1,25 @@
+{
+  "name": "scrapy",
+  "version": "1.0.0",
+  "description": "Web scraping tool using Puppeteer",
+  "main": "web-scraper.js",
+  "scripts": {
+    "start": "node scripts/web-scraper.js",
+    "scrape": "node scripts/web-scraper.js",
+    "extract-links": "node scripts/link-extractor.js",
+    "batch": "node scripts/batch-processor.js",
+    "merge-pdfs": "node scripts/pdf-merger.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "puppeteer",
+    "web-scraping",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "puppeteer": "^24.19.0"
+  }
+}

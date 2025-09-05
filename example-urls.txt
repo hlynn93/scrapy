@@ -1,0 +1,9 @@
+# Example URLs for batch processing
+# Lines starting with # are comments and will be ignored
+
+https://example.com
+https://github.com
+
+# Add more URLs here as needed
+# https://stackoverflow.com
+# https://news.ycombinator.com
